@@ -25,8 +25,8 @@ module "web" {
 
   name               = "web"
   availability_zones = ["eu-west-1a", "eu-west-1b"]
-  image_id           = "ami-0synthetic"
-  instance_type      = "m5.large"
+  image_id           = "ami-0syntheticarm"
+  instance_type      = "m7g.large"
   min_size           = 2
   max_size           = 2
   desired_capacity   = 2
